@@ -1,0 +1,17 @@
+Final Validation Metrics (Best Model) - Swin-T
+Accuracy: 0.9950
+Precision (dog=1): 1.0000
+Recall (dog=1): 0.9900
+Confusion Matrix (rows=true, cols=pred):
+          pred_cat  pred_dog
+true_cat        200         0
+true_dog          2       198
+Classification Report:
+              precision    recall  f1-score   support
+
+        cats     0.9901    1.0000    0.9950       200
+        dogs     1.0000    0.9900    0.9950       200
+
+    accuracy                         0.9950       400
+   macro avg     0.9950    0.9950    0.9950       400
+weighted avg     0.9950    0.9950    0.9950       400

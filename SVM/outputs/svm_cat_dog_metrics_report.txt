@@ -1,0 +1,17 @@
+Final Metrics - SVM
+Accuracy: 0.6650
+Precision (dog=1): 0.6486
+Recall (dog=1): 0.7200
+Confusion Matrix (rows=true, cols=pred):
+          pred_cat  pred_dog
+true_cat        122        78
+true_dog         56       144
+Classification Report:
+              precision    recall  f1-score   support
+
+         cat     0.6854    0.6100    0.6455       200
+         dog     0.6486    0.7200    0.6825       200
+
+    accuracy                         0.6650       400
+   macro avg     0.6670    0.6650    0.6640       400
+weighted avg     0.6670    0.6650    0.6640       400

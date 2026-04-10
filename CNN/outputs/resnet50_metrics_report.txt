@@ -1,0 +1,17 @@
+Final Validation Metrics (Best Model)
+Accuracy: 0.9925
+Precision (dog=1): 1.0000
+Recall (dog=1): 0.9850
+Confusion Matrix (rows=true, cols=pred):
+          pred_cat  pred_dog
+true_cat        200         0
+true_dog          3       197
+Classification Report:
+              precision    recall  f1-score   support
+
+        cats     0.9852    1.0000    0.9926       200
+        dogs     1.0000    0.9850    0.9924       200
+
+    accuracy                         0.9925       400
+   macro avg     0.9926    0.9925    0.9925       400
+weighted avg     0.9926    0.9925    0.9925       400

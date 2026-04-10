@@ -1,0 +1,8 @@
+.vscode/
+__pycache__/
+*.pyc
+
+*.pth
+*.pkl
+*.pt
+*.ckpt
